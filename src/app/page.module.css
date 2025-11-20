@@ -6,14 +6,14 @@
   --button-primary-hover: #383838;
   --button-secondary-hover: #f2f2f2;
 
-  display: grid;
-  grid-template-rows: 20px 1fr 20px;
   align-items: center;
   justify-items: center;
   min-height: 100svh;
   padding: 80px;
-  gap: 64px;
-  font-family: var(--font-geist-sans);
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -164,4 +164,34 @@ a.secondary {
   .logo {
     filter: invert();
   }
+}
+
+.dataCard {
+  border: 3px solid #1D1F1E;
+  border-radius: 1.5rem;
+  padding: 1em;
+  width: 75vw;
+  height: 50vh;
+}
+
+.logo {
+  display: flex;
+  width: 6.125rem;
+  height: 6.125rem;
+  padding: 0.1795rem;
+  justify-content: center;
+  align-items: center;
+  gap: 0.1795rem;
+  flex-shrink: 0;
+  border-radius: 528.01725rem;
+  border: 4.596px solid #B6B6B6;
+  background-image: url("https://pngimg.com/uploads/apple_logo/apple_logo_PNG19674.png");
+}
+
+#bottomNav {
+
+}
+
+#stockDescription {
+
 }
